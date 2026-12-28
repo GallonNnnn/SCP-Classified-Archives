@@ -1,0 +1,7 @@
+{
+  "appId": "org.scpfoundation.classifiedarchives",
+  "appName": "SCP Classified Archives",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": { "allowMixedContent": false }
+}

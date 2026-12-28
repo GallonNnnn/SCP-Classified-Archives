@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SCP Classified Archives</string>
+    <string name="title_activity_main">SCP Classified Archives</string>
+    <string name="package_name">org.scpfoundation.classifiedarchives</string>
+    <string name="custom_url_scheme">org.scpfoundation.classifiedarchives</string>
+</resources>
